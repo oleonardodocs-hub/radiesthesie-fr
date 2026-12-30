@@ -1,0 +1,19 @@
+{
+ "name": "Radiesthésie Complète",
+ "short_name": "Radiesthésie",
+ "description": "121 planches de radiesthésie, biomètres, circuits radioniques et guides.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#13213d",
+ "lang": "fr",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any maskable"
+  }
+ ]
+}
