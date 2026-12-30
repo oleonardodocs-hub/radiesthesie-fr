@@ -193,12 +193,16 @@
 /* BONUS */
 #rc-france .bonus-grid{
  display:grid;
- grid-template-columns:repeat(3,minmax(0,1fr));
- gap:14px;margin:32px 0 27px;text-align:left;
+ grid-template-columns:repeat(5,minmax(0,1fr));
+ gap:16px;margin:32px 0 27px;
 }
 #rc-france .bonus{
  background:#243654;border:1px solid #344765;
- border-radius:12px;padding:22px;min-height:166px;
+ border-radius:12px;padding:20px 18px 22px;text-align:center;
+}
+#rc-france .bonus .livre{
+ display:block;width:100%;max-width:250px;
+ height:auto;margin:0 auto 14px;
 }
 #rc-france .bonus .num{
  font-size:12px;color:#ffc14b;
@@ -327,10 +331,14 @@
  #rc-france .wrap{padding:0 17px}
  #rc-france .checks,
  #rc-france .pain,
- #rc-france .why,
- #rc-france .bonus-grid{
+ #rc-france .why{
   grid-template-columns:1fr;
  }
+ #rc-france .bonus-grid{
+  grid-template-columns:1fr 1fr;gap:10px;
+ }
+ #rc-france .bonus{padding:12px 10px 16px}
+ #rc-france .bonus h3{font-size:15px}
  #rc-france .review-slide{flex-basis:90%}
  #rc-france .bonus{min-height:0}
  #rc-france .btn{width:100%}
@@ -449,51 +457,61 @@ decoding="async">
 <p class="intro"> Des ressources complémentaires pour consulter, organiser et approfondir. </p>
 <div class="bonus-grid">
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-01.webp" alt="Bonus 01 : 121 planches en PNG" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 01</div>
 <h3>121 planches en PNG</h3>
 <p>Des images à consulter séparément du PDF.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-02.webp" alt="Bonus 02 : Apprendre à utiliser le pendule" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 02</div>
 <h3>Apprendre à utiliser le pendule</h3>
 <p>Les premières bases pour vous familiariser avec le pendule.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-03.webp" alt="Bonus 03 : Fabriquer votre propre pendule" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 03</div>
 <h3>Fabriquer votre propre pendule</h3>
 <p>Un guide pour réaliser un pendule vous-même.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-04.webp" alt="Bonus 04 : Biomètre des 121 planches" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 04</div>
 <h3>Biomètre des 121 planches</h3>
 <p>Un outil de consultation associé à la collection.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-05.webp" alt="Bonus 05 : 42 biomètres de recherche" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 05</div>
 <h3>42 biomètres de recherche</h3>
 <p>Un ensemble de planches pour enrichir votre pratique.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-06.webp" alt="Bonus 06 : 31 circuits radioniques" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 06</div>
 <h3>31 circuits radioniques</h3>
 <p>Des schémas supplémentaires inclus dans le kit.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-07.webp" alt="Bonus 07 : Guide des questions essentielles" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 07</div>
 <h3>Guide des questions essentielles</h3>
 <p>Des idées pour bien formuler vos questions et vos notes.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-08.webp" alt="Bonus 08 : Guide pratique des planches" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 08</div>
 <h3>Guide pratique des planches</h3>
 <p>Une aide à garder à portée de main pendant la consultation.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-09.webp" alt="Bonus 09 : Tableau de recherche et d’analyse" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 09</div>
 <h3>Tableau de recherche et d'analyse</h3>
 <p>Un support complémentaire pour vos archives.</p>
 </article>
 <article class="bonus">
+<img class="livre" src="https://mondodelsapere.online/wp-content/uploads/2026/12/radiesthesie-fr-bonus-10.webp" alt="Bonus 10 : Radiesthésie + ChatGPT" width="560" height="738" loading="lazy" decoding="async">
 <div class="num">BONUS 10</div>
 <h3>Radiesthésie + ChatGPT</h3>
 <p>Des conseils pour utiliser ChatGPT dans votre apprentissage.</p>
@@ -551,7 +569,7 @@ decoding="async">
 </div>
 <a
 class="btn buy-btn rc-checkout"
-href="LINK_CHECKOUT_FR"> JE VEUX LE KIT À 27&nbsp;€ → </a>
+href="https://pay.hotmart.com/T109307405I?checkoutMode=10"> JE VEUX LE KIT À 27&nbsp;€ → </a>
 <p class="small"> Produit numérique · Paiement unique · Taxes incluses </p>
 </div>
 </div>
